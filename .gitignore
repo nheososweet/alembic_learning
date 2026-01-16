@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments (Môi trường ảo) ---
+# Không bao giờ push thư mục chứa thư viện lên git
+venv/
+.venv/
+env/
+.env_dir/
+
+# --- Environment Variables (QUAN TRỌNG) ---
+# Chứa mật khẩu DB, Secret Key. Tuyệt đối không push file này.
+.env
+.env.*
+!.env.example
+
+# --- Database ---
+# Nếu dùng SQLite thì bỏ qua file db
+*.db
+*.sqlite3
+
+# --- IDE & Editor (Cấu hình máy cá nhân) ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Testing & Coverage ---
+.coverage
+htmlcov/
+.pytest_cache/
+
+# --- Distribution / Builds ---
+dist/
+build/
+*.egg-info/
+
+# --- Logs ---
+*.log
+logs/

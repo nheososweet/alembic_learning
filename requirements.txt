@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+sqlalchemy          # Core: Để code Python tương tác với DB
+alembic             # Core: Quản lý migration
+psycopg2-binary     # Driver: Để Python nói chuyện với Postgres (Sync)
+python-dotenv       # Tiện ích: Để đọc file .env (bảo mật password)
